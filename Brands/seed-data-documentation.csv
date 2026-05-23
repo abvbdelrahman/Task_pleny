@@ -1,0 +1,11 @@
+Case #,Case Name,Description,Brand Name,Year Founded,Number of Locations,Scenario,Edge Cases / Test Coverage
+1,Modern Tech Startup,Recently founded tech company with multiple locations,CloudSync Technologies,2020,15,Tests recent company with moderate location count,Recent year validation (2020)
+2,Established Financial Institution,Long-standing financial services company with extensive network,Heritage Banking Group,1985,250,Tests well-established company with large location network,Large numberOfLocations (250)
+3,Retail Chain - Mid-sized,Growing retail brand with moderate expansion,Urban Fashion Collective,2010,45,Tests mid-range company with reasonable growth,Medium-range values for all fields
+4,Historic Enterprise,Century-old company with strong heritage,Artisan Crafts Ltd,1924,8,Tests historical company with minimal locations,"Low numberOfLocations (8), old founding year (1924)"
+5,Global Food & Beverage,International F&B chain with worldwide presence,Taste Around The World,2005,1200,Tests large enterprise with massive location count,"Very high numberOfLocations (1200) - edge of typical range"
+6,Healthcare Provider - Single Location,Specialized healthcare facility focused on quality,Wellness Care Center,2015,1,Tests minimum numberOfLocations (1) - single location business,Minimum numberOfLocations (1)
+7,Pharmaceutical Company,Leading pharmaceutical research and distribution,MediCare Pharma Solutions,1970,35,Tests company from 1970s with moderate distribution,Older founding year (1970)
+8,Digital Services - Minimal Physical Presence,Tech-first company with minimal physical locations,CloudCore Digital,2022,3,Tests very recent company with minimal locations,"Recent year (2022), low locations (3)"
+9,Hospitality Chain,Large hotel and resort chain,Comfort Stays International,1995,450,Tests large hospitality network,High numberOfLocations (450)
+10,Logistics & Distribution,Logistics company with distribution centers,Swift Delivery Networks,2008,62,Tests logistics infrastructure with multiple hubs,Moderate-high numberOfLocations (62)

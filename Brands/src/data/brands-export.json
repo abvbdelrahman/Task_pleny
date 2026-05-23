@@ -1,0 +1,191 @@
+[
+  {
+    "_id": "66069ff93007b006635c0245",
+    "brandName": "Ward, Hand and Ortiz",
+    "yearCreated": "1970",
+    "headquarters": "Jastside",
+    "numberOfLocations": 2132,
+    "updatedAt": "2026-05-23T02:10:23.989Z",
+    "yearFounded": 1600
+  },
+  {
+    "_id": "66069ff93007b006635c0246",
+    "brandName": "Ergonomic Frozen Bacon",
+    "yearFounded": 1600,
+    "headquarters": "Gavinstead",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-23T02:10:23.994Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0247",
+    "brandName": "Breitenberg, Greenholt and Ledner",
+    "yearFounded": 1982,
+    "headquarters": "Fort Lenna",
+    "numberOfLocations": 1000,
+    "updatedAt": "2026-05-23T02:10:23.996Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0248",
+    "brandName": "Modern Granite Fish",
+    "yearFounded": 1600,
+    "yearCreated": "1970",
+    "headquarters": "Kundebury",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-23T02:10:23.998Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0249",
+    "brandName": "Gorgeous Granite Pizza",
+    "headquarters": "Jonesborough",
+    "numberOfLocations": 1,
+    "yearsFounded": "1980",
+    "updatedAt": "2026-05-23T02:10:23.999Z",
+    "yearFounded": 1600
+  },
+  {
+    "_id": "66069ff93007b006635c024a",
+    "brandName": "Oriental Plastic Pants",
+    "yearFounded": 1600,
+    "yearCreated": 1970,
+    "headquarters": "Wardfort",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-23T02:10:24.001Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024b",
+    "brandName": "Refined Granite Towels",
+    "yearFounded": 1600,
+    "headquarters": "Lemkeland",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-23T02:10:24.003Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024c",
+    "brandName": "Corkery Inc",
+    "yearFounded": 1935,
+    "numberOfLocations": 9200,
+    "hqAddress": "DuBuqueburgh",
+    "headquarters": "Unknown",
+    "updatedAt": "2026-05-23T02:10:24.004Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024d",
+    "yearFounded": 1600,
+    "headquarters": "West Mylesboro",
+    "numberOfLocations": 1,
+    "brand": {
+      "name": "Licensed Concrete Tuna"
+    },
+    "brandName": "Unknown Brand",
+    "updatedAt": "2026-05-23T02:10:24.006Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024e",
+    "brandName": "Generic Cotton Pizza",
+    "yearFounded": 1600,
+    "headquarters": "North Ralphport",
+    "numberOfLocations": 1,
+    "brand": "",
+    "updatedAt": "2026-05-23T02:10:24.007Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e2",
+    "brandName": "CloudSync Technologies",
+    "yearFounded": 2020,
+    "headquarters": "Abbottside",
+    "numberOfLocations": 15,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.295Z",
+    "updatedAt": "2026-05-23T02:10:40.295Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e3",
+    "brandName": "Heritage Banking Group",
+    "yearFounded": 1985,
+    "headquarters": "Fort Wyatttown",
+    "numberOfLocations": 250,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e4",
+    "brandName": "Urban Fashion Collective",
+    "yearFounded": 2010,
+    "headquarters": "Rutherfordhaven",
+    "numberOfLocations": 45,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e5",
+    "brandName": "Artisan Crafts Ltd",
+    "yearFounded": 1924,
+    "headquarters": "West Ryderchester",
+    "numberOfLocations": 8,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e6",
+    "brandName": "Taste Around The World",
+    "yearFounded": 2005,
+    "headquarters": "East Philstead",
+    "numberOfLocations": 1200,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e7",
+    "brandName": "Wellness Care Center",
+    "yearFounded": 2015,
+    "headquarters": "Clintonfort",
+    "numberOfLocations": 1,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e8",
+    "brandName": "MediCare Pharma Solutions",
+    "yearFounded": 1970,
+    "headquarters": "Tulsa",
+    "numberOfLocations": 35,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09e9",
+    "brandName": "CloudCore Digital",
+    "yearFounded": 2022,
+    "headquarters": "Runolfsdottirworth",
+    "numberOfLocations": 3,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09ea",
+    "brandName": "Comfort Stays International",
+    "yearFounded": 1995,
+    "headquarters": "Lake Don",
+    "numberOfLocations": 450,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  },
+  {
+    "_id": "6a110ca070a1b5c32c6a09eb",
+    "brandName": "Swift Delivery Networks",
+    "yearFounded": 2008,
+    "headquarters": "North Ambrose",
+    "numberOfLocations": 62,
+    "__v": 0,
+    "createdAt": "2026-05-23T02:10:40.296Z",
+    "updatedAt": "2026-05-23T02:10:40.296Z"
+  }
+]
